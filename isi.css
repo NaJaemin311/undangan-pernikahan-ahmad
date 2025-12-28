@@ -1,0 +1,334 @@
+body{
+    justify-content: center;
+    text-align: center;
+    color: #812d00;
+    
+}
+
+.beranda{
+    background-image: url(bg1.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    min-height: 100vh;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding-top: 250px;
+    inline-size: 1.5;
+}
+
+.judul{
+    margin-top: 100px;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+.nama{
+    font-size: 36px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+    text-align: center;
+    line-height: 1.5;
+}
+.kalimat1{
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.5;
+}
+.tanggal{
+    font-size: 18px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.countdown{
+    display:flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    line-height: 1.1;
+    font-size: small;
+}
+.countdown div{
+    background: rgb(188, 56, 0);
+    color: white;
+    padding: 8px;
+    border-radius: 10px;
+    height: 50px;
+    width: 55px;
+    text-align: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.countdown span{font-size: 20px;font-weight: bold;}
+
+.ayat{
+    background: url(bg2.jpeg);
+    background-size: cover;
+    background-position: center;
+    display: flow-root;
+    height: 50vh;
+    text-align: center;
+    justify-content: center;
+    padding-top: 90px;
+}
+
+.arab{
+    line-height: 1.5;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 20px;
+}
+
+.artii{
+    font-weight: bold;
+    line-height: 1;
+    font-size: 16px;
+}
+
+.arti1{
+    line-height: 1.5;
+    font-size: 14px;
+    padding: 30px;
+}
+
+.arti{
+    font-weight: bold;
+    line-height: 1;
+    font-size: 16px;
+}
+
+
+.mempelai{
+    background: url(bg1.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flow-root;
+    height: 75vh;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding-top: 80px;
+}
+
+.kalimat2{
+    margin-top: 10px;
+    line-height: 1.5;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.nama1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 22px;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 0.5;
+    margin-top: 40px;
+}
+.nama2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 22px;
+    font-weight: bold;
+    font-style: italic;
+    line-height: 0.5;
+    margin-top: 40px;
+}
+
+.event-section{
+    background: url(bg3.jpeg);
+    background-size: cover;
+    background-position: center;
+    padding: 40px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.save{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 24px;
+    margin: 3px;
+    font-style: italic;
+}
+
+.event-card{
+    background: url(bg4.jpeg);
+    border-radius: 24px;
+    padding: 30px 20px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,.1);
+}
+
+.event-card h2{
+    font-family: serif;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.event-card.show{
+    opacity: 0;
+    transform: translateY(0);
+}
+
+.tanggal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+    font-weight: bold;
+}
+.tanggal span{
+    font-size: 16px;
+}
+.angka {
+    font-size: 26px;
+    line-height: 1;
+}
+.angka small{
+    font-size: 12px;
+}
+.waktu{
+    margin-bottom: 6px;
+    font-size: 16px;
+}
+.lokasi{
+    font-size: 16px;
+     font-weight: bold;
+     line-height: 1.5;
+}
+.alamat{
+    font-size: 16px;
+    margin: 10px 0 20px;
+    line-height: 1.5;
+}
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background: #f7f3ee;
+  font-family: serif;
+}
+
+/* SECTION */
+.gallery-section{
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* JUDUL */
+.gallery-title{
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #5a3d2b;
+}
+
+/* SLIDER */
+.slider{
+  max-width: 360px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* SLIDES */
+.slides{
+  display: flex;
+  transition: transform .8s ease-in-out;
+}
+
+/* GAMBAR */
+.slides img{
+  width: 100%;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+/* DOTS */
+.dots{
+  margin-top: 15px;
+}
+
+.dots span{
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #c4b5a5;
+  border-radius: 50%;
+  margin: 0 4px;
+}
+
+.dots span.active{
+  background: #5a3d2b;
+}
+
+
+.penutup{
+    background-image: url(bg4.jpeg);
+    background-size: cover;
+    background-position: center;
+    display: flow-root;
+    height: 40vh;
+    text-align: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.kalimat3{
+    margin-top: 50px;
+    padding: 15px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+.mengundang{
+    font-size: 16px;
+    font-style: italic;
+    font-weight: bold;
+}
+.keluarga{
+    font-size: 16px;
+    color: #d10000;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 3px;
+    padding: 10px 40px;
+    background: #b03e00;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.cover button{
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    background: #a57c52;
+    color: white;
+    border-radius: 30px;
+    position: relative;
+    z-index: 99;
+    pointer-events: auto;
+}
+
+
+
+/*Content*/
+footer{text-align: center;padding: 15px;background: #333;color: white}
+
+/*Animation*/
+.fade-up{
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s}
+.fade-up.show{
+    opacity: 1;
+    transform: translateY(0);}

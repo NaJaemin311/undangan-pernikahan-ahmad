@@ -1,0 +1,43 @@
+body{
+    background-image: url('bg1.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 98vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    color: #963500;
+}
+.judul{
+    margin-top: 200px;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.nama{
+    font-size: 36px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+    text-align: center;
+    line-height: 1;
+}
+.kalimat{
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 0.8;
+}
+.tempat{
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 2;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 3px;
+    padding: 10px 25px;
+    background: #963500;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+}
